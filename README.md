@@ -1,4 +1,6 @@
-# Mochi's Toolbox (SO CUTE AND ITS LOLCAT YOU NEED TO USE) Beta 0.7
+# Mochi's ToolBox -The Ultimate ToolBox For Linux- (Beta 0.7)
+
+This project was built on an Arch ThinkCentre E93z, But it's mostly a script with a cute GUI and a pet cat so It'll work on most Linux distros i hope-  
 
 A kawaii and dummy desktop GUI for the stuff you do to Android phones all the time: reboot into
 Download / EDL / Recovery / Bootloader, read device info, manage apps and files, grab logs,
