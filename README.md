@@ -1,8 +1,10 @@
-# Mochi's Toolbox 🐱
+# Mochi's Toolbox (SO CUTE AND ITS LOLCAT YOU NEED TO USE) Beta 0.7
 
-A cute desktop GUI for the stuff you do to Android phones all the time: reboot into
+A kawaii and dummy desktop GUI for the stuff you do to Android phones all the time: reboot into
 Download / EDL / Recovery / Bootloader, read device info, manage apps and files, grab logs,
-flash images, and poke Qualcomm / MediaTek / Huawei devices that don't even boot Android.
+flash images, and poke Qualcomm / MediaTek / Huawei devices that don't even boot Android because EDL is a pain in the a*s...
+
+AND YES THIS IS VIBECODED DONT HATE ON THE PROJECT AND DONT BULLY ME.
 
 It is a front-end: it runs the real tools (`adb`, `fastboot`, `heimdall`, `edl`, `mtk`, …)
 for you and shows their output. **Nothing is bundled** - you install the tools you need.
@@ -10,20 +12,20 @@ for you and shows their output. **Nothing is bundled** - you install the tools y
 ![Rebootz tab, pink theme](screenshots/pink.png)
 ![Miscz tab, dark theme](screenshots/dark.png)
 
-> ## ⚠️ Use at your own risk
-> Flashing, erasing, unlocking bootloaders and writing partitions can **brick your phone**,
-> wipe your data, and may void your warranty (Samsung Knox is permanent). Back up first,
-> keep the battery charged, and double-check every confirmation. Erase, unlock and
+> ##  Use at your own risk
+> Flashing, erasing, unlocking bootloaders and writing partitions can **brick your phone!!!** I AM NOT RESPONSIBLE AT ANY SORT OF DEAD SD CARDS AND DEAD PHONES.
+> wipe your data, and may void your warranty (Samsung Knox is permanent as you know, so i am not responsible for your 10 YEAR OLD J3 THAT SOMEHOW STILL HAS A WARRANTY.). Back up first (responsible,high five!),
+> keep the battery charged(because mid flash kaboom: emergency software so.. charge.), and double-check every confirmation. Erase, unlock and
 > partition-write ask you to type a confirmation word, and everything else asks yes/no -
 > read what you are confirming. This software comes
 > with no warranty (see [LICENSE](LICENSE)). Not affiliated with Samsung, Google, Qualcomm,
-> MediaTek, Huawei or the authors of the tools it drives.
+> MediaTek, Huawei or the authors of the tools it drives- (it would be horrible if they did it anyways)
 
 ## What's inside
-
+Tools!!!11!1!!! (no shit sherlock)
 | Tab | What it does |
 |---|---|
-| **Rebootz** | Reboot to Download (Samsung), EDL (Qualcomm), Recovery, Bootloader, Sideload, Fastbootd, normal, or power off |
+| **Rebootz** | Reboot to Download (Samsung), EDL (Qualcomm), Recovery, Bootloader, Sideload, Fastbootd, normal, or power off | (edl works as i remember)
 | **Info?** | Model, Android version, security patch, battery, bootloader lock state, Knox warranty bit, root check |
 | **Toolz** | Install APKs (or drag & drop one in), screenshots, screen mirroring via scrcpy, screen recording, wireless ADB (tcpip + Android 11+ pairing) |
 | **Shellz>** | Run `adb shell` commands with history, optional `su -c`, quick-command presets |
@@ -93,7 +95,7 @@ and replug the phone.
   little more than `adb sideload`. The app shows what the phone actually answered.
 - Live logcat on a serial that doesn't exist waits forever; that's how `adb` behaves.
 - Partition and package names are validated before they reach a command line.
-
+  IT HAS A DAMN CAT KITTY CAT CAT CAT CAT CAT CAT CAT CAT CAT CAT
 ## Contributing
 
 Issues and pull requests are welcome. Please include your phone model, chipset, the tool
