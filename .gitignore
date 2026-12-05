@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.bak*
+*.img
+*.zip
+*.rar
+*.apk
+odin-backups/
+odin-logs/
+.venv/
